@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>E-Learning Platform</title>
+<script>
+if(localStorage.getItem("elearn_currentUser")){
+    window.location.href = "Dashboard.html";
+} else {
+    window.location.href = "Login.html";
+}
+</script>
+</head>
+<body>
+<p style="font-family:Arial, sans-serif; text-align:center; margin-top:40px;">Redirecting...</p>
+</body>
+</html>
